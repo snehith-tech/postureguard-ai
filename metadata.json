@@ -1,0 +1,6 @@
+{
+  "name": "PostureGuard",
+  "description": "AI-Based Ergonomic Posture and RSI Risk Detection System companion app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
