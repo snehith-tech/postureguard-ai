@@ -1,0 +1,48 @@
+{
+  "model_type": "StackingHybridEnsemble",
+  "ensemble_members": [
+    "XGBoost",
+    "LightGBM"
+  ],
+  "calibrated": true,
+  "n_estimators": 160,
+  "max_depth": 12,
+  "features": [
+    "neck_inclination_deg",
+    "shoulder_tilt_deg",
+    "torso_inclination_deg",
+    "torso_lateral_lean",
+    "left_elbow_angle_deg",
+    "right_elbow_angle_deg",
+    "shoulder_width_norm",
+    "head_shoulder_ratio",
+    "body_asymmetry_score",
+    "neck_forward_pitch_deg",
+    "head_depth_ratio",
+    "head_scale_ratio",
+    "nose_shoulder_vertical_ratio",
+    "hips_visible",
+    "arms_visible",
+    "delta_neck_pitch_deg",
+    "delta_head_shoulder_ratio",
+    "delta_shoulder_tilt_deg"
+  ],
+  "classes": [
+    "GOOD",
+    "POOR",
+    "WARNING"
+  ],
+  "training_accuracy": 0.9875,
+  "training_samples": 23316,
+  "real_samples": 3451,
+  "dataset_source": "real_webcam+multiposture+soulsync+office_posture+legacy_v1+biomechanical_baseline",
+  "trained_at": "2026-12-09 16:51:05Z",
+  "source_breakdown": {
+    "real_webcam": 3451,
+    "multiposture": 3366,
+    "soulsync": 5542,
+    "office_posture": 991,
+    "legacy_v1": 90,
+    "biomechanical_baseline": 3960
+  }
+}
