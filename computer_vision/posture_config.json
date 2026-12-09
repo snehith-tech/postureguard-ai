@@ -1,0 +1,20 @@
+{
+  "description": "PostureGuard Ergonomic Thresholds (Aspect-Corrected + 3D Depth Laptop Baseline)",
+  "neck_warning_deg": 15.0,
+  "neck_poor_deg": 25.0,
+  "neck_forward_pitch_warning_deg": 15.0,
+  "neck_forward_pitch_poor_deg": 25.0,
+  "shoulder_tilt_warning_deg": 5.0,
+  "shoulder_tilt_poor_deg": 10.0,
+  "torso_inclination_warning_deg": 12.0,
+  "torso_inclination_poor_deg": 22.0,
+  "torso_lateral_lean_threshold": 0.045,
+  "head_shoulder_ratio_warning": 0.36,
+  "head_shoulder_ratio_poor": 0.28,
+  "head_drop_delta_warning": -0.07,
+  "head_drop_delta_poor": -0.13,
+  "elbow_min_angle_deg": 70.0,
+  "elbow_max_angle_deg": 135.0,
+  "asymmetry_warning_score": 0.25,
+  "asymmetry_poor_score": 0.45
+}
