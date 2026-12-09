@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934017270806",
+    "project_id": "postureguard-e3fc0",
+    "storage_bucket": "postureguard-e3fc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934017270806:android:efd19868504520cdefa137",
+        "android_client_info": {
+          "package_name": "com.aistudio.postureguard.kznqvx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSPsOPS8MjHY4ytIsIoHGqghbvZWJzSqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
